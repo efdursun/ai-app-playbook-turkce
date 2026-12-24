@@ -42,7 +42,7 @@ Google Play: Veri güvenliği formu, hesap silme (uygulama içi + web URL'si), h
 
 - **KVKK:** Türkiye'deki kullanıcılardan kişisel veri topluyorsan KVKK kapsamında aydınlatma metni hazırla; açık rıza gereken işlemler ve yurt dışına (Cloudflare, OpenRouter, Tinybird gibi) veri aktarımı için uygun hukuki dayanağı belirle. Veri işleme envanteri ve VERBİS kaydı yükümlülüğünü bir KVKK danışmanıyla kontrol et.
 - **Tüketici mevzuatı:** Türkiye'deki kullanıcılara satışta mesafeli sözleşme, cayma hakkı ve abonelik iptaliyle ilgili bilgilendirme yükümlülüklerini Gizlilik Politikası ve Kullanım Şartları'na ekle.
-- **Vergi:** App Store, Google Play ve Stripe gelirlerin için şahıs şirketi veya limited/anonymous şirket kurulumu ve KDV yükümlülükleri için mali müşavire danış.
+- **Vergi:** App Store, Google Play ve Stripe gelirlerin için şahıs şirketi, limited şirket veya anonim şirket kurulumu ve KDV yükümlülükleri için mali müşavire danış.
 
 ## Kaynaklar
 

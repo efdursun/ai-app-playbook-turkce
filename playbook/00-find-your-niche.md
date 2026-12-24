@@ -31,7 +31,7 @@ Her kriteri 1–5 arası puanla. Toplam 35 üzerinden 25+ ise ve hiçbir kriter 
 | 1 | **Acı veya arzu** | İnsanlar bunun için zaten para ödüyor ya da etrafından dolanıyor | Olsa iyi olur |
 | 2 | **Sıklık** | Günlük | Yılda birkaç kez |
 | 3 | **Demo edilebilirlik** | Videonun 3 saniyesinde anlaşılır | Anlatmak gerekir |
-| 4 | **YZ motor** | YZ olmadan var olamaz | CRUD üzerine YZ süsü |
+| 4 | **YZ motoru** | YZ olmadan var olamaz | CRUD üzerine YZ süsü |
 | 5 | **Ödeme isteği** | $30/yıl kolay | Kitle ücretsiz bekliyor |
 | 6 | **Ulaşılabilir kitle** | Net bir TikTok/Reels/Reddit topluluğu | "Herkes" |
 | 7 | **Düşük risk** | Tıbbi/hukuki/finansal sorumluluk yok | Düzenlenmiş veya yüksek riskli alan |
@@ -56,7 +56,7 @@ Her kriteri 1–5 arası puanla. Toplam 35 üzerinden 25+ ise ve hiçbir kriter 
 
 | Alan | İncele | YZ'nin işi | Dikkat |
 |---|---|---|---|
-| **Beslenme ve fitness** | Cal AI, Ladder, MacroFactor | Görü → makrolar, uyarlanan planlar | Tıbbi iddia yok; dürüst doğruluk; yeme bozukluğu hassasiyeti |
+| **Beslenme ve fitness** | Cal AI, Ladder, MacroFactor | Görüntü → makrolar, uyarlanan planlar | Tıbbi iddia yok; dürüst doğruluk; yeme bozukluğu hassasiyeti |
 | **Sağlık tarayıcıları** | Yuka, PictureThis | OCR + görü + bilgi tabanı | Kaynak göster; sağlık iddialarında dikkatli ol |
 | **Öğrenme ve diller** | Duolingo, Speak, Photomath | Öğretmen, konuşma, değerlendirme | Reşit olmayanlar (COPPA); akademik dürüstlük; mevsimsellik |
 | **İnanç ve farkındalık** | Hallow, Finch | Kişiselleştirilmiş yansımalar, soru-cevap | Doğruluk, saygı; savunmasız kullanıcılar |

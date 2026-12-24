@@ -7,7 +7,7 @@
 
 | Özellik | Ne kullan |
 |---|---|
-| [`anonymous`](https://www.better-auth.com/docs/plugins/anonymous) | Kayıt olmadan uygulamayı kullan; bağlanınca veri taşınır |
+| [`anonymous`](https://www.better-auth.com/docs/plugins/anonymous) | Kayıt olmadan uygulamayı kullan; bağlanınca veriler taşınır |
 | [Apple](https://www.better-auth.com/docs/authentication/apple) yerel `idToken` | iOS'ta tek dokunuşla Sign in with Apple |
 | [Google](https://www.better-auth.com/docs/authentication/google) `idToken` | Android ve web |
 | [`magicLink`](https://www.better-auth.com/docs/plugins/magic-link) | Cloudflare Email Service ile şifresiz e-posta |

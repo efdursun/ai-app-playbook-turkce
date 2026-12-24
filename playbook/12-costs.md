@@ -21,7 +21,7 @@ indirmeler × %30 deneme başlatır × %30 öder × $30/yıl  =  indirme başın
 Mağaza komisyonları ve pazarlama hariçtir.
 
 - Gelir = o ay başlayan yeni $30'lık yıllık abonelikler. Aboneler 12 ay boyunca birikir.
-- YZ: OpenRouter üzerinden `deepseek/deepseek-v4.1-flash-1017`, 1M token başına $0.15 / $0.60 + %5,5 kredi ücreti. 1.500 giriş + 400 çıkış = çağrı başına **$0.00049**. Aylık çağrılar: abone 60 (günde 2), deneme 15, deneme dışı indirme 2.
+- YZ: OpenRouter üzerinden `deepseek/deepseek-v4.1-flash-1017`, 1M token başına $0.15 / $0.60 + %5,5 kredi ücreti. 1.500 giriş + 400 çıkış = çağrı başına **$0.00049**. Aylık çağrılar: abone 60 (günde 2), deneme 15, deneme başlatmayan indirme 2.
 - Cloudflare: Workers, D1, R2, KV, Durable Objects, Queues, Email. Aktif kullanıcı/ay başına: 500 istek, 10 MB R2, 3 e-posta.
 - Tinybird: tüm aktif kullanıcılar için olaylar ve hatalar, ücretsiz katmandan başlayarak.
 
@@ -57,7 +57,7 @@ Kaynaklar: [Vercel](https://vercel.com/pricing) · [Supabase](https://supabase.c
 ## Nasıl okunmalı
 
 1. Deneme başlatma %30 → %40 = gelirde +%33.
-2. DeepSeek ≈ abone/ay başına $0,03; gelir $2,50. Her çağrıda öncü model ≈ 15 kat daha pahalı; sadece eval'ler kullanıcıların fark ettiğini gösteriyorsa kullan ([05](05-ai.md)).
+2. DeepSeek ≈ abone başına ayda $0,03; abone başına gelir ayda $2,50. Her çağrıda öncü model ≈ 15 kat daha pahalı; sadece eval'ler kullanıcıların fark ettiğini gösteriyorsa kullan ([05](05-ai.md)).
 3. Fotoğraf ve görsel üretimi uygulamaları çağrı başına daha pahalıdır. Tinybird'deki gerçek `ai_call.cost_usd` değerlerini kullan.
 4. Bir YZ iş akışı bir GPU'yu meşgul tutmaya başladığında Vast.ai veya RunPod sıklıkla birkaç kat daha ucuzdur ([05](05-ai.md)).
 5. İndirme başına $2,70, edinme maliyetinin tavanıdır ([11](11-distribution.md)).

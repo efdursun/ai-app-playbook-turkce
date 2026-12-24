@@ -57,7 +57,7 @@ Yazımlar idempotenttir (olay kimliğine göre). Tüm istemciler `GET /me/entitl
 ## Türkiye notu
 
 - **Stripe:** Stripe'ın Türkiye'de yerleşik şirketler için genel erişime açık olup olmadığını başlamadan önce güncel olarak kontrol et. Erişim yoksa web ödemeleri için iyzico, PayTR gibi yerel sağlayıcılara ya da Superwall web checkout'un desteklediği ülkelere yönel.
-- **Mobil gelirler:** App Store ve Google Play ödemelerini Türkiye'de almak için şahıs şirketi veya limited/anonymous şirket yapısı gerekir. Vergi, KDV ve gelir vergisi yükümlülükleri için bir mali müşavire danış.
+- **Mobil gelirler:** App Store ve Google Play ödemelerini Türkiye'de almak için şahıs şirketi, limited şirket veya anonim şirket yapısı gerekir. Vergi, KDV ve gelir vergisi yükümlülükleri için bir mali müşavire danış.
 - **Fiyat yerelleştirme:** Türkiye mağaza vitrininde Apple ve Google fiyatları TL'ye çevirir; alım gücüne uygun bir TL fiyat aralığı seçmek için mağaza fiyat matrislerini kullan.
 
 ## Kaynaklar

@@ -9,7 +9,7 @@
 
 | Ürün | İncele | Kopyala |
 |---|---|---|
-| **Çek / tara → sonuç** | Cal AI, Yuka, PictureThis, Photomath | Anında kamera; ~1 sn sonuç; büyük puan; renk kodlu kararlar |
+| **Çek / tara → sonuç** | Cal AI, Yuka, PictureThis, Photomath | Anında kamera; ~1 sn sonuç; büyük puan; renk kodlu sonuçlar |
 | **Günlük alışkanlık / öğrenme** | Duolingo, Finch, Speak | Seriler, karakter, kutlama, ses, kısa oturum, sıradaki ders hazır |
 | **Plan / koçluk** | Ladder, Cal AI'ın plan ekranı, Flo | Plan açılışı, "bugün" ana ekranı, ilerleme halkaları, check-in'ler |
 | **YZ sohbeti / arkadaş** | [EcoGPT](https://ecogpt.com), ChatGPT, Speak | Streaming metin, anında gezinme, önerilen prompt'lar, ses |
