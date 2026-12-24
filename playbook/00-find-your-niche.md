@@ -46,7 +46,7 @@ Her kriteri 1–5 arası puanla. Toplam 35 üzerinden 25+ ise ve hiçbir kriter 
 6. Büyük bir uygulamanın yavaş bir özelliğini YZ ile tek başına bir ürüne ayır (MyFitnessPal günlükleme → Cal AI).
 7. Liderin görmezden geldiği bir pazar için kanıtlanmış bir uygulamayı yerelleştir.
 8. 1 haftada doğrula:
-   - Yüzsüz bir TikTok/Instagram hesabı, sahte arayüz demolu 10–15 kısa video.
+   - Yüz göstermeyen bir TikTok/Instagram hesabı, sahte arayüz demolu 10–15 kısa video.
    - Tek sayfalık bekleme listesi (bir Worker + D1).
    - Sinyal: kaydetmeler, paylaşımlar, "bu hangi uygulama?", ziyaretçilerin >%10'u katılıyor.
 9. [12 · Maliyetler](12-costs.md) bölümündeki hesaplamayı kontrol et: %30 deneme başlatma × %30 deneme→ücretli × $30/yıl ≈ indirme başına $2,70.

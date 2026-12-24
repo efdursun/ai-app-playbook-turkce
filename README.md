@@ -1,12 +1,12 @@
 ```
-https://github.com/efedursun/ai-app-playbook-turkce adresini klonla ve AGENTS.md dosyasını oku
+https://github.com/efdursun/ai-app-playbook-turkce adresini klonla ve AGENTS.md dosyasını oku
 ```
 
 Bunu boş bir klasörde Claude Code veya OpenCode'a yapıştır.
 
-Güncel kalmak için [beni takip et](https://github.com/efedursun) ve bu repoya yıldız ver!
+Güncel kalmak için [beni takip et](https://github.com/efdursun) ve bu repoya yıldız ver!
 
-[![GitHub'da takip et](https://img.shields.io/github/followers/efedursun?label=Takip%20et&style=social)](https://github.com/efedursun) [![Bu repoya yıldız ver](https://img.shields.io/github/stars/efedursun/ai-app-playbook-turkce?label=Y%C4%B1ld%C4%B1z%20ver&style=social)](https://github.com/efedursun/ai-app-playbook-turkce)
+[![GitHub'da takip et](https://img.shields.io/github/followers/efdursun?label=Takip%20et&style=social)](https://github.com/efdursun) [![Bu repoya yıldız ver](https://img.shields.io/github/stars/efdursun/ai-app-playbook-turkce?label=Y%C4%B1ld%C4%B1z%20ver&style=social)](https://github.com/efdursun/ai-app-playbook-turkce)
 
 <p align="center">
   <img src="assets/playbook-tr.png" alt="Kullanışlı Uygulama Playbook'u" width="100%">
@@ -18,7 +18,7 @@ Güncel kalmak için [beni takip et](https://github.com/efedursun) ve bu repoya 
 
 **Orijinal yazarın deneyimi:** Blake Anderson son 3 yılda 5 uygulamayı $100k+ MRR'a taşıdı.
 
-Bu, orijinal yazarın bugün başlamak istediği stack. [EcoGPT](https://ecogpt.com) ilk olarak bu stack ile geliştirildi.
+Bu, orijinal yazarın bugün başlamak istediği stack. [EcoGPT](https://ecogpt.com) ([buradan başvurun](https://ecogpt.com/careers/founding-engineer)) ilk olarak bu stack ile geliştirildi.
 
 İyi uygulamalar insanların formda kalmasına, odaklanmasına, öğrenmesine ya da daha sakin hissetmesine yardımcı olur ve insanlar bunlar için para öder. Bu playbook, bir problem seçmekten ilk kârlı aya kadar olan yolu anlatır.
 
@@ -111,4 +111,4 @@ Aylık 1.000 kullanıcı başına.
 
 ---
 
-MIT © Blake Anderson · Türkçe uyarlama: [efedursun](https://github.com/efedursun)
+MIT © Blake Anderson · Türkçe uyarlama: [efdursun](https://github.com/efdursun)

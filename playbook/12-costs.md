@@ -46,7 +46,7 @@ Aylık 100.000 MAU'da, **1.000 kullanıcı başına** maliyet, aynı kullanım.
 
 **Kullanıcı başına aylık kullanım:** 500 API isteği, 10 MB depolama, 10 MB indirme, 60 YZ çağrısı (1.500 giriş + 400 çıkış), 100 olay, 1 hata, 3 e-posta. Vercel: stream edilen YZ çağrısı başına ~10 sn açık kalma, diğer isteklerde ~0,2 sn, 1 GB bellek.
 
-- YZ: OpenAI `gpt-6-astra` ($10 / $50 per 1M) = 1k kullanıcı başına **$2.100**, DeepSeek'in 70 katı.
+- YZ: OpenAI `gpt-6-astra` (1M token başına $10 / $50) = 1k kullanıcı başına **$2.100**, DeepSeek'in 70 katı.
 - Kimlik doğrulama: Clerk 50.000 kullanıcıdan sonra kullanıcı başına $0,02. Better Auth, Worker'ındaki bir kütüphanedir.
 - 1.000 kullanıcıda: bizimki ayda ~**$5** (YZ hariç), popüler olan **~$45–75/ay** (Vercel $20 + Supabase $25, ikinci koltukta Sentry $29 ile).
 - Lovable: Pro'da 100 kredi başına $25, Business'ta $50; barındırma ve YZ kredileri paylaşır.
